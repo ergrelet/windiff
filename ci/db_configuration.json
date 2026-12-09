@@ -1,198 +1,18 @@
 {
     "oses": [
         {
-            "version": "11-Insider",
-            "update": "12b40fc3-4def-42c4-8bab-dc8a213a16e6",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "e250fa19-30d0-4855-9e78-61704792e155",
-            "architecture": "amd64"
-        },
-        {
             "version": "11-24H2",
-            "update": "KB5120998",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5122880",
+            "update": "KB5089573",
             "architecture": "amd64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5083768",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5134134",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1607",
-            "update": "KB5126868",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "c2244dcc-57d1-40f2-875b-97c56c2cc86c",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5134130",
-            "architecture": "arm64"
         },
         {
             "version": "11-24H2",
             "update": "KB5134133",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5126657",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5089549",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5089573",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-22H2",
-            "update": "BASE",
             "architecture": "arm64"
         },
         {
             "version": "21H2",
-            "update": "KB5131096",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "132bf691-577f-47d7-96e8-4b9fb50d1832",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5135564",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "63e3467c-e031-4c2d-b7c8-e32b12753247",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "19821235-2bbb-4c37-86eb-7dc61b3f1d80",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5132059",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5101684",
-            "architecture": "arm64"
-        },
-        {
-            "version": "1709",
-            "update": "BASE",
-            "architecture": "arm64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5120249",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5086672",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5074109",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5121003",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5077241",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5078129",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1607",
-            "update": "KB5091572",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "c766ff18-0f9c-4628-9d0e-8aef2fcdd3fc",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5089548",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "cb0f12bf-cd10-404a-ba07-3b7fd181a813",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5101681",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5078127",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5078132",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "BASE",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5124008",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5131087",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5126653",
+            "update": "KB5077796",
             "architecture": "arm64"
         },
         {
@@ -201,18 +21,188 @@
             "architecture": "amd64"
         },
         {
+            "version": "1607",
+            "update": "KB5126868",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5077241",
+            "architecture": "arm64"
+        },
+        {
             "version": "11-23H2",
-            "update": "KB5136483",
+            "update": "KB5122880",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5121003",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "89851b08-f15d-4997-bfc9-15f74b2d6dcc",
             "architecture": "amd64"
         },
         {
             "version": "11-25H2",
-            "update": "BASE",
+            "update": "KB5127936",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5124008",
             "architecture": "amd64"
         },
         {
             "version": "11-24H2",
             "update": "KB5079473",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "6a026348-b99e-4efd-8bca-82f1022e50e5",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5083768",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5136483",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5087420",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5131096",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "11f88fca-9267-48b6-8bdd-5044ca736f41",
+            "architecture": "arm64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5073724",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5132061",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "cb0f12bf-cd10-404a-ba07-3b7fd181a813",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5089549",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5077239",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5129242",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5078127",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5082200",
+            "architecture": "arm64"
+        },
+        {
+            "version": "1809",
+            "update": "KB5082123",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5126657",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1903",
+            "update": "BASE",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5077179",
+            "architecture": "arm64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5075912",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1803",
+            "update": "BASE",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5124010",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1809",
+            "update": "KB5078131",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5120996",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "22561d30-8f96-4955-af88-941862e1a719",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5122878",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "6848e148-e484-4f7e-a9be-7b00db0f2013",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5089570",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "d63ae637-0511-4ee2-a034-5ee555b16788",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5101649",
             "architecture": "amd64"
         },
         {
@@ -226,14 +216,14 @@
             "architecture": "amd64"
         },
         {
-            "version": "1809",
-            "update": "KB5082123",
-            "architecture": "amd64"
+            "version": "11-24H2",
+            "update": "KB5095093",
+            "architecture": "arm64"
         },
         {
-            "version": "11-Insider",
-            "update": "73019af0-66fc-4a3c-8b16-8aadca5f51b9",
-            "architecture": "arm64"
+            "version": "11-23H2",
+            "update": "KB5093998",
+            "architecture": "amd64"
         },
         {
             "version": "11-Insider",
@@ -241,93 +231,48 @@
             "architecture": "amd64"
         },
         {
-            "version": "11-23H2",
-            "update": "KB5099414",
-            "architecture": "arm64"
-        },
-        {
             "version": "11-26H1",
-            "update": "BASE",
+            "update": "KB5121000",
             "architecture": "amd64"
         },
         {
             "version": "11-24H2",
-            "update": "KB5077744",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5124006",
+            "update": "KB5094126",
             "architecture": "amd64"
         },
         {
             "version": "11-23H2",
-            "update": "KB5129242",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5129194",
+            "update": "KB5120240",
             "architecture": "amd64"
-        },
-        {
-            "version": "1809",
-            "update": "KB5134124",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "8178d3fb-1956-434d-8bd8-648f91b11780",
-            "architecture": "arm64"
         },
         {
             "version": "11-23H2",
-            "update": "KB5082052",
+            "update": "KB5126653",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5073455",
             "architecture": "amd64"
         },
         {
             "version": "21H2",
-            "update": "KB5134125",
+            "update": "KB5134642",
             "architecture": "amd64"
         },
         {
             "version": "11-Insider",
-            "update": "22561d30-8f96-4955-af88-941862e1a719",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "8259d05f-2b07-4260-8188-f0f0d2523c7a",
-            "architecture": "amd64"
+            "update": "03a48db2-7b19-4120-a96d-c6bfc5266d45",
+            "architecture": "arm64"
         },
         {
             "version": "21H2",
-            "update": "KB5122878",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-26H2",
             "update": "BASE",
             "architecture": "amd64"
         },
         {
-            "version": "11-25H2",
-            "update": "KB5132057",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5127653",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5087420",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5121000",
+            "version": "21H2",
+            "update": "KB5078129",
             "architecture": "amd64"
         },
         {
@@ -336,398 +281,58 @@
             "architecture": "amd64"
         },
         {
-            "version": "21H2",
-            "update": "KB5075912",
-            "architecture": "arm64"
-        },
-        {
             "version": "11-23H2",
-            "update": "KB5075941",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5078883",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1803",
-            "update": "BASE",
+            "update": "KB5134130",
             "architecture": "arm64"
         },
         {
-            "version": "11-26H1",
-            "update": "KB5077179",
-            "architecture": "amd64"
-        },
-        {
             "version": "11-Insider",
-            "update": "6f8bd7d2-36a4-4ef7-b498-93b4c95c8df4",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1607",
-            "update": "KB5131291",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "106c99a8-5620-4b79-b626-1d9aec13da46",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1607",
-            "update": "KB5078938",
+            "update": "8259d05f-2b07-4260-8188-f0f0d2523c7a",
             "architecture": "amd64"
         },
         {
             "version": "21H2",
-            "update": "KB5136493",
+            "update": "KB5120249",
             "architecture": "amd64"
-        },
-        {
-            "version": "1809",
-            "update": "BASE",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "1465fb16-3004-4cd8-8421-262019088548",
-            "architecture": "arm64"
-        },
-        {
-            "version": "1809",
-            "update": "KB5134640",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1507",
-            "update": "BASE",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5120996",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "fc27c714-c711-4a26-808c-b5073c5186a7",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5087544",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "5b512c02-053a-4b01-b576-3a31f50ccaac",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5073455",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5122880",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5083768",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "72e50079-51e2-4a6c-8794-8e6229e8640e",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5095091",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1607",
-            "update": "KB5094122",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5120240",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5124012",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5077239",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5095093",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5073724",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5089549",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "f83f95b6-3f92-47c1-b9ef-ca12e925adc0",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H2",
-            "update": "BASE",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H1",
-            "update": "BASE",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5132061",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5101649",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "1d105b27-d647-4405-8feb-29ec5acd7f0d",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "c3e98026-e31c-4082-98e8-b5a7ef6b4cf7",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "84b44351-710a-4337-bd6f-0fc6c5f8e12b",
-            "architecture": "arm64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5131096",
-            "architecture": "arm64"
-        },
-        {
-            "version": "1903",
-            "update": "BASE",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5132265",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5135566",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5127648",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5094127",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5085516",
-            "architecture": "arm64"
-        },
-        {
-            "version": "1809",
-            "update": "KB5078752",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5077241",
-            "architecture": "arm64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5078129",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5083769",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "41e49604-db29-479e-935d-2d15b2611ab3",
-            "architecture": "arm64"
-        },
-        {
-            "version": "1607",
-            "update": "KB5129239",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5101681",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5074105",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5078127",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5083631",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5079466",
-            "architecture": "arm64"
         },
         {
             "version": "11-24H2",
             "update": "KB5121767",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "5f5dba53-64ac-4815-bbdd-0e63ce84ab27",
             "architecture": "amd64"
         },
         {
-            "version": "21H2",
-            "update": "KB5077796",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5078132",
+            "version": "11-Insider",
+            "update": "73019af0-66fc-4a3c-8b16-8aadca5f51b9",
             "architecture": "arm64"
         },
         {
-            "version": "11-23H2",
-            "update": "KB5131087",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5101650",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-25H2",
+            "version": "11-26H2",
             "update": "BASE",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5094126",
             "architecture": "amd64"
         },
         {
-            "version": "11-24H2",
-            "update": "KB5079473",
+            "version": "11-Insider",
+            "update": "a7553010-0768-40fa-9b27-715d8e657efb",
             "architecture": "arm64"
         },
         {
-            "version": "1809",
-            "update": "KB5120238",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
+            "version": "11-21H2",
             "update": "BASE",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "b91a877d-dfe5-4d08-b8a7-c2b9284b8421",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5077744",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5129194",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5120998",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "ad797313-9cfd-46b9-8dab-a6a5eab0e3b7",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5129236",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5134125",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "18fd94c1-4ca9-46b6-8e76-d1f4aff84633",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "aab2b64c-3521-4716-9060-632df5659bfd",
             "architecture": "amd64"
         },
         {
             "version": "11-24H2",
-            "update": "KB5079391",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-25H2",
-            "update": "KB5127936",
+            "update": "KB5134133",
             "architecture": "amd64"
         },
         {
             "version": "11-Insider",
-            "update": "87eb00ac-5c24-4a60-a005-a5bbf9f58b2f",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5095051",
+            "update": "1a797730-d7dc-41c4-963b-698d9462d592",
             "architecture": "amd64"
         },
         {
@@ -737,103 +342,48 @@
         },
         {
             "version": "11-26H1",
-            "update": "KB5127653",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5121000",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5124010",
+            "update": "KB5079489",
             "architecture": "amd64"
         },
         {
-            "version": "11-Insider",
-            "update": "f6c5c37a-b405-4fca-b89b-4a0a127a283c",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "5486793c-ef16-4f21-b397-f0321a833424",
+            "version": "11-25H2",
+            "update": "KB5132057",
             "architecture": "amd64"
-        },
-        {
-            "version": "2004",
-            "update": "BASE",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5086672",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5074109",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "a957679e-46f0-4587-999f-711d92d6a097",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5134642",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "9e1ca263-6656-4cd9-ac64-8595cb4f5284",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5075941",
-            "architecture": "arm64"
         },
         {
             "version": "1607",
-            "update": "KB5087537",
+            "update": "KB5131291",
             "architecture": "amd64"
         },
         {
-            "version": "11-23H2",
-            "update": "KB5078883",
+            "version": "11-24H2",
+            "update": "KB5085516",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "f83f95b6-3f92-47c1-b9ef-ca12e925adc0",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-25H2",
+            "update": "KB5127936",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "0c8299e9-1d3c-4a6e-b9db-b8a123543da1",
             "architecture": "arm64"
         },
         {
             "version": "11-24H2",
-            "update": "KB5129195",
-            "architecture": "arm64"
-        },
-        {
-            "version": "1809",
-            "update": "KB5094123",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "03a48db2-7b19-4120-a96d-c6bfc5266d45",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5077179",
+            "update": "KB5121003",
             "architecture": "arm64"
         },
         {
             "version": "11-Insider",
-            "update": "6848e148-e484-4f7e-a9be-7b00db0f2013",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1809",
-            "update": "KB5075904",
-            "architecture": "amd64"
+            "update": "0007fb42-9b78-4a4c-8826-d99e9a9b3012",
+            "architecture": "arm64"
         },
         {
             "version": "1607",
@@ -841,73 +391,28 @@
             "architecture": "amd64"
         },
         {
-            "version": "21H2",
-            "update": "KB5136493",
-            "architecture": "arm64"
-        },
-        {
-            "version": "20H2",
-            "update": "BASE",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "f81dbe37-942c-4c1e-9659-75874dbbf0e9",
+            "version": "11-26H1",
+            "update": "KB5083768",
             "architecture": "arm64"
         },
         {
             "version": "11-23H2",
-            "update": "KB5093998",
+            "update": "KB5136483",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5087420",
+            "architecture": "arm64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5131096",
             "architecture": "arm64"
         },
         {
             "version": "11-26H1",
-            "update": "KB5089570",
-            "architecture": "arm64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5087544",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5129242",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5073455",
-            "architecture": "arm64"
-        },
-        {
-            "version": "1607",
-            "update": "KB5120418",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1809",
-            "update": "KB5099538",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1909",
-            "update": "BASE",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "096acf58-d51e-463f-8d35-75b9b452800c",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1809",
-            "update": "KB5129238",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1703",
-            "update": "BASE",
+            "update": "KB5079466",
             "architecture": "amd64"
         },
         {
@@ -916,174 +421,24 @@
             "architecture": "amd64"
         },
         {
-            "version": "11-26H1",
-            "update": "KB5095091",
+            "version": "11-24H2",
+            "update": "KB5089549",
             "architecture": "arm64"
         },
         {
-            "version": "11-Insider",
-            "update": "de38e33e-b4cc-430e-bfd9-a40b99c28034",
-            "architecture": "amd64"
+            "version": "11-26H1",
+            "update": "KB5077239",
+            "architecture": "arm64"
         },
         {
             "version": "11-23H2",
-            "update": "KB5077797",
-            "architecture": "arm64"
-        },
-        {
-            "version": "21H2",
-            "update": "BASE",
-            "architecture": "arm64"
-        },
-        {
-            "version": "1607",
-            "update": "KB5082198",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H1",
-            "update": "BASE",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "3c67f186-0b5c-4c40-9dd6-21331d14c287",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5127646",
-            "architecture": "amd64"
-        },
-        {
-            "version": "22H2",
-            "update": "BASE",
-            "architecture": "arm64"
-        },
-        {
-            "version": "1809",
-            "update": "KB5122876",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1607",
-            "update": "KB5075999",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5099539",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5074976",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "ea1b655b-a2a6-458c-a686-56734572d99c",
-            "architecture": "arm64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5078885",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "0007fb42-9b78-4a4c-8826-d99e9a9b3012",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "422c8f02-0670-4a20-b4be-6df672ab86a9",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1809",
-            "update": "KB5078131",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "7ecc9161-99d9-44b4-8f5d-6d6af05c88d0",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "19997fc0-5760-4e2b-baaa-c74a66ba7eb9",
-            "architecture": "arm64"
-        },
-        {
-            "version": "1607",
-            "update": "KB5099535",
+            "update": "KB5099414",
             "architecture": "amd64"
         },
         {
             "version": "11-24H2",
-            "update": "KB5074105",
+            "update": "KB5078127",
             "architecture": "arm64"
-        },
-        {
-            "version": "1803",
-            "update": "BASE",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5121767",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5079489",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5077796",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "b9f10e04-388a-4841-8524-e65fa8789060",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "3e0e4e6d-3366-431d-b469-ad868dbf8967",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "c3a9b208-4ef4-47b9-a35d-c49436347474",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1809",
-            "update": "KB5126651",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5120996",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "d63ae637-0511-4ee2-a034-5ee555b16788",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5134134",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "0aaa4b9b-83a8-452a-876d-61194aa75fdc",
-            "architecture": "amd64"
         },
         {
             "version": "11-Insider",
@@ -1091,33 +446,73 @@
             "architecture": "amd64"
         },
         {
+            "version": "21H2",
+            "update": "KB5126657",
+            "architecture": "arm64"
+        },
+        {
             "version": "11-Insider",
-            "update": "0db8c2f0-f5b3-4484-8acf-cf416554d59f",
+            "update": "830c1119-4ec6-4761-a3ca-ca6bbbe6d1be",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5075912",
+            "architecture": "arm64"
+        },
+        {
+            "version": "1803",
+            "update": "BASE",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "BASE",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5124010",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "f48d35d4-cbb7-4a00-a0c3-2502ff6588ba",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5075941",
             "architecture": "arm64"
         },
         {
             "version": "11-24H2",
-            "update": "KB5077181",
+            "update": "KB5074109",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5101684",
             "architecture": "amd64"
         },
         {
             "version": "1809",
-            "update": "KB5131085",
+            "update": "KB5122876",
             "architecture": "amd64"
         },
         {
-            "version": "11-24H2",
-            "update": "KB5134133",
+            "version": "21H2",
+            "update": "KB5122878",
             "architecture": "arm64"
         },
         {
-            "version": "1607",
-            "update": "KB5134123",
+            "version": "11-24H2",
+            "update": "KB5120998",
             "architecture": "amd64"
         },
         {
-            "version": "11-23H2",
-            "update": "KB5120240",
+            "version": "21H2",
+            "update": "KB5074976",
             "architecture": "amd64"
         },
         {
@@ -1127,138 +522,48 @@
         },
         {
             "version": "11-26H1",
-            "update": "KB5077239",
-            "architecture": "amd64"
+            "update": "KB5101649",
+            "architecture": "arm64"
         },
         {
-            "version": "21H2",
-            "update": "KB5129236",
-            "architecture": "arm64"
+            "version": "11-24H2",
+            "update": "KB5077744",
+            "architecture": "amd64"
         },
         {
             "version": "11-Insider",
-            "update": "6a026348-b99e-4efd-8bca-82f1022e50e5",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5079391",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5132061",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5101649",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1809",
-            "update": "KB5087538",
+            "update": "106c99a8-5620-4b79-b626-1d9aec13da46",
             "architecture": "amd64"
         },
         {
             "version": "11-25H2",
-            "update": "KB5127936",
-            "architecture": "arm64"
-        },
-        {
-            "version": "1607",
-            "update": "KB5134786",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5095051",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5132059",
-            "architecture": "arm64"
-        },
-        {
-            "version": "1903",
             "update": "BASE",
             "architecture": "amd64"
         },
         {
-            "version": "1809",
-            "update": "KB5091573",
-            "architecture": "amd64"
-        },
-        {
             "version": "11-26H1",
-            "update": "KB5132265",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5135566",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1607",
-            "update": "KB5073722",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5120249",
+            "update": "KB5121000",
             "architecture": "arm64"
         },
         {
-            "version": "1511",
-            "update": "BASE",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "1f34321e-c5bd-4296-a1a3-cd23d53b4fbd",
+            "version": "11-24H2",
+            "update": "KB5094126",
             "architecture": "arm64"
         },
         {
-            "version": "11-26H1",
-            "update": "KB5083806",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5124010",
+            "version": "11-23H2",
+            "update": "KB5120240",
             "architecture": "arm64"
         },
         {
-            "version": "11-26H1",
-            "update": "KB5089548",
+            "version": "11-23H2",
+            "update": "KB5126653",
             "architecture": "arm64"
         },
         {
-            "version": "11-21H2",
-            "update": "BASE",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5085516",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1607",
-            "update": "KB5074974",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1809",
-            "update": "KB5074975",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5083769",
-            "architecture": "amd64"
+            "version": "11-23H2",
+            "update": "KB5073455",
+            "architecture": "arm64"
         },
         {
             "version": "21H2",
@@ -1267,123 +572,83 @@
         },
         {
             "version": "11-Insider",
-            "update": "0c8299e9-1d3c-4a6e-b9db-b8a123543da1",
+            "update": "de38e33e-b4cc-430e-bfd9-a40b99c28034",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "41e49604-db29-479e-935d-2d15b2611ab3",
+            "architecture": "arm64"
+        },
+        {
+            "version": "1607",
+            "update": "KB5091572",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "BASE",
             "architecture": "arm64"
         },
         {
             "version": "11-Insider",
-            "update": "e40554cc-ac0b-4a07-b9a0-701d7893a07e",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "80338691-87c9-4f05-af86-d45e0cf883e0",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5079466",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "BASE",
+            "update": "f81dbe37-942c-4c1e-9659-75874dbbf0e9",
             "architecture": "arm64"
         },
         {
             "version": "11-24H2",
-            "update": "KB5124008",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5136483",
-            "architecture": "arm64"
-        },
-        {
-            "version": "1809",
-            "update": "KB5077795",
+            "update": "KB5135566",
             "architecture": "amd64"
         },
         {
-            "version": "11-Insider",
-            "update": "88bc5ef9-0d4e-400c-9c94-a6d5484660b9",
+            "version": "21H2",
+            "update": "KB5078129",
+            "architecture": "arm64"
+        },
+        {
+            "version": "2004",
+            "update": "BASE",
             "architecture": "arm64"
         },
         {
             "version": "11-Insider",
-            "update": "8e873b0a-877d-4ee4-a764-e1a2e5f9903f",
+            "update": "12b40fc3-4def-42c4-8bab-dc8a213a16e6",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5120249",
             "architecture": "arm64"
         },
         {
             "version": "11-26H1",
-            "update": "BASE",
-            "architecture": "arm64"
+            "update": "KB5095091",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5089548",
+            "architecture": "amd64"
         },
         {
             "version": "11-26H1",
             "update": "KB5124006",
-            "architecture": "arm64"
+            "architecture": "amd64"
         },
         {
             "version": "11-Insider",
-            "update": "5904f74b-9130-4526-887c-d0399adb9ea7",
-            "architecture": "arm64"
+            "update": "e250fa19-30d0-4855-9e78-61704792e155",
+            "architecture": "amd64"
         },
         {
-            "version": "11-Insider",
-            "update": "f48d35d4-cbb7-4a00-a0c3-2502ff6588ba",
-            "architecture": "arm64"
-        },
-        {
-            "version": "1909",
+            "version": "1709",
             "update": "BASE",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5134130",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5082200",
-            "architecture": "arm64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5126657",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5082052",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5089573",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-22H2",
-            "update": "BASE",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5122878",
             "architecture": "arm64"
         },
         {
             "version": "11-26H1",
-            "update": "KB5127646",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-26H2",
-            "update": "BASE",
-            "architecture": "arm64"
+            "update": "KB5101681",
+            "architecture": "amd64"
         },
         {
             "version": "11-26H1",
@@ -1391,9 +656,14 @@
             "architecture": "amd64"
         },
         {
-            "version": "11-Insider",
-            "update": "1a797730-d7dc-41c4-963b-698d9462d592",
+            "version": "11-26H1",
+            "update": "KB5132265",
             "architecture": "amd64"
+        },
+        {
+            "version": "11-21H2",
+            "update": "BASE",
+            "architecture": "arm64"
         },
         {
             "version": "11-Insider",
@@ -1401,108 +671,23 @@
             "architecture": "arm64"
         },
         {
-            "version": "21H2",
-            "update": "KB5099539",
-            "architecture": "arm64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5074976",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5101684",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1709",
-            "update": "BASE",
-            "architecture": "amd64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5078885",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5121003",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "c23917e5-387d-4c79-8849-7b2b3d3a443a",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5126653",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5129195",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "64b19285-7e29-43e6-90c1-16e24ae2500e",
-            "architecture": "amd64"
-        },
-        {
             "version": "11-26H1",
             "update": "KB5079489",
             "architecture": "arm64"
         },
         {
-            "version": "11-Insider",
-            "update": "b7d56fa5-000d-49fd-b2a8-2a734a27a70c",
+            "version": "11-25H2",
+            "update": "KB5132057",
             "architecture": "arm64"
         },
         {
             "version": "11-Insider",
-            "update": "830c1119-4ec6-4761-a3ca-ca6bbbe6d1be",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1809",
-            "update": "BASE",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5099414",
-            "architecture": "amd64"
-        },
-        {
-            "version": "1607",
-            "update": "KB5123099",
-            "architecture": "amd64"
-        },
-        {
-            "version": "20H2",
-            "update": "BASE",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5093998",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-26H1",
-            "update": "KB5089570",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "11f88fca-9267-48b6-8bdd-5044ca736f41",
+            "update": "1f34321e-c5bd-4296-a1a3-cd23d53b4fbd",
             "architecture": "arm64"
         },
         {
             "version": "11-24H2",
-            "update": "KB5077181",
+            "update": "KB5085516",
             "architecture": "arm64"
         },
         {
@@ -1512,82 +697,147 @@
         },
         {
             "version": "11-Insider",
-            "update": "9001e7ee-0788-40a8-bbda-6dd61a8811fb",
+            "update": "c766ff18-0f9c-4628-9d0e-8aef2fcdd3fc",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "1d105b27-d647-4405-8feb-29ec5acd7f0d",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1809",
+            "update": "KB5087538",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5078883",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5127646",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1607",
+            "update": "KB5074974",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5079466",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "7ecc9161-99d9-44b4-8f5d-6d6af05c88d0",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "422c8f02-0670-4a20-b4be-6df672ab86a9",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1607",
+            "update": "KB5073722",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1809",
+            "update": "KB5074975",
             "architecture": "amd64"
         },
         {
             "version": "11-Insider",
-            "update": "a7553010-0768-40fa-9b27-715d8e657efb",
+            "update": "63e3467c-e031-4c2d-b7c8-e32b12753247",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5099414",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "5b512c02-053a-4b01-b576-3a31f50ccaac",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "6f8bd7d2-36a4-4ef7-b498-93b4c95c8df4",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "b91a877d-dfe5-4d08-b8a7-c2b9284b8421",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "5486793c-ef16-4f21-b397-f0321a833424",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "BASE",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5075941",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5099539",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5079391",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1809",
+            "update": "KB5134124",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5078132",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5095051",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5134134",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1607",
+            "update": "KB5120418",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5074109",
             "architecture": "arm64"
         },
         {
             "version": "11-24H2",
-            "update": "KB5095093",
+            "update": "KB5101684",
             "architecture": "arm64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5073724",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "b7cbe624-ae0e-43a7-93e4-b56e624489ee",
-            "architecture": "amd64"
         },
         {
             "version": "11-Insider",
             "update": "a5adbf5d-2aee-442d-900c-4eff46a2407f",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "02fcd0b0-08f7-4bff-bf92-c7d68bc14cc1",
-            "architecture": "arm64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "5f5dba53-64ac-4815-bbdd-0e63ce84ab27",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5077797",
-            "architecture": "amd64"
-        },
-        {
-            "version": "22H2",
-            "update": "BASE",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-25H2",
-            "update": "KB5132057",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-Insider",
-            "update": "5843705f-1c98-404a-a371-de61bb26c07e",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5087420",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-23H2",
-            "update": "KB5134650",
-            "architecture": "amd64"
-        },
-        {
-            "version": "11-24H2",
-            "update": "KB5127648",
-            "architecture": "arm64"
-        },
-        {
-            "version": "21H2",
-            "update": "KB5094127",
             "architecture": "arm64"
         },
         {
@@ -1596,13 +846,323 @@
             "architecture": "amd64"
         },
         {
+            "version": "11-24H2",
+            "update": "KB5120998",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "096acf58-d51e-463f-8d35-75b9b452800c",
+            "architecture": "amd64"
+        },
+        {
             "version": "21H2",
-            "update": "KB5075912",
+            "update": "KB5074976",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5124012",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5077744",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "8e873b0a-877d-4ee4-a764-e1a2e5f9903f",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-25H2",
+            "update": "BASE",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "c3e98026-e31c-4082-98e8-b5a7ef6b4cf7",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "3c67f186-0b5c-4c40-9dd6-21331d14c287",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5135566",
+            "architecture": "arm64"
+        },
+        {
+            "version": "1809",
+            "update": "BASE",
+            "architecture": "arm64"
+        },
+        {
+            "version": "1709",
+            "update": "BASE",
             "architecture": "amd64"
         },
         {
             "version": "11-26H1",
-            "update": "KB5083806",
+            "update": "KB5095091",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "c3a9b208-4ef4-47b9-a35d-c49436347474",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5089548",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5124006",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "72e50079-51e2-4a6c-8794-8e6229e8640e",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5077797",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5101681",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5135564",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "87eb00ac-5c24-4a60-a005-a5bbf9f58b2f",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5082052",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5132265",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "80338691-87c9-4f05-af86-d45e0cf883e0",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1511",
+            "update": "BASE",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5129194",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1809",
+            "update": "KB5131085",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "e40554cc-ac0b-4a07-b9a0-701d7893a07e",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "5904f74b-9130-4526-887c-d0399adb9ea7",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5078883",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5127646",
+            "architecture": "arm64"
+        },
+        {
+            "version": "1607",
+            "update": "KB5134786",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "9001e7ee-0788-40a8-bbda-6dd61a8811fb",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "b9f10e04-388a-4841-8524-e65fa8789060",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "BASE",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5129236",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1607",
+            "update": "KB5123099",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "1465fb16-3004-4cd8-8421-262019088548",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "c23917e5-387d-4c79-8849-7b2b3d3a443a",
+            "architecture": "arm64"
+        },
+        {
+            "version": "1809",
+            "update": "KB5134640",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5077181",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5083769",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5078132",
+            "architecture": "amd64"
+        },
+        {
+            "version": "22H2",
+            "update": "BASE",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5099539",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5079391",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "19821235-2bbb-4c37-86eb-7dc61b3f1d80",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5074105",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5078885",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1809",
+            "update": "KB5078752",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1703",
+            "update": "BASE",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5095051",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5131087",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5134134",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "64b19285-7e29-43e6-90c1-16e24ae2500e",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "18fd94c1-4ca9-46b6-8e76-d1f4aff84633",
+            "architecture": "arm64"
+        },
+        {
+            "version": "1607",
+            "update": "KB5099535",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1809",
+            "update": "KB5126651",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1607",
+            "update": "KB5075999",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "02fcd0b0-08f7-4bff-bf92-c7d68bc14cc1",
+            "architecture": "arm64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5134125",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "9e1ca263-6656-4cd9-ac64-8595cb4f5284",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "c2244dcc-57d1-40f2-875b-97c56c2cc86c",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5087544",
             "architecture": "arm64"
         },
         {
@@ -1611,9 +1171,439 @@
             "architecture": "amd64"
         },
         {
-            "version": "11-21H2",
+            "version": "1809",
+            "update": "BASE",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5127648",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "aab2b64c-3521-4716-9060-632df5659bfd",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5129195",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "b7cbe624-ae0e-43a7-93e4-b56e624489ee",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "132bf691-577f-47d7-96e8-4b9fb50d1832",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5077797",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-22H2",
             "update": "BASE",
             "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "a957679e-46f0-4587-999f-711d92d6a097",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "0aaa4b9b-83a8-452a-876d-61194aa75fdc",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5082052",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5086672",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1607",
+            "update": "KB5082198",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "8178d3fb-1956-434d-8bd8-648f91b11780",
+            "architecture": "arm64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5094127",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5129194",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5127653",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1909",
+            "update": "BASE",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H1",
+            "update": "BASE",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "3e0e4e6d-3366-431d-b469-ad868dbf8967",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "0db8c2f0-f5b3-4484-8acf-cf416554d59f",
+            "architecture": "arm64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5136493",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "88bc5ef9-0d4e-400c-9c94-a6d5484660b9",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5083806",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1607",
+            "update": "KB5087537",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5132059",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "f6c5c37a-b405-4fca-b89b-4a0a127a283c",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5083631",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "BASE",
+            "architecture": "arm64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5129236",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5134650",
+            "architecture": "arm64"
+        },
+        {
+            "version": "20H2",
+            "update": "BASE",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "84b44351-710a-4337-bd6f-0fc6c5f8e12b",
+            "architecture": "arm64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5077796",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5077241",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5089573",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5122880",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5101650",
+            "architecture": "arm64"
+        },
+        {
+            "version": "1809",
+            "update": "KB5091573",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5077181",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5083769",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5079473",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1809",
+            "update": "KB5129238",
+            "architecture": "amd64"
+        },
+        {
+            "version": "22H2",
+            "update": "BASE",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5124008",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5074105",
+            "architecture": "arm64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5078885",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5132061",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5131087",
+            "architecture": "arm64"
+        },
+        {
+            "version": "1809",
+            "update": "KB5120238",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5073724",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "19997fc0-5760-4e2b-baaa-c74a66ba7eb9",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "ad797313-9cfd-46b9-8dab-a6a5eab0e3b7",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5129242",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1809",
+            "update": "KB5099538",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5134125",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1903",
+            "update": "BASE",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5077179",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1809",
+            "update": "KB5075904",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5087544",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5120996",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1607",
+            "update": "KB5129239",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1607",
+            "update": "KB5094122",
+            "architecture": "amd64"
+        },
+        {
+            "version": "1809",
+            "update": "KB5077795",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5127648",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-22H2",
+            "update": "BASE",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5129195",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "ea1b655b-a2a6-458c-a686-56734572d99c",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5089570",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "fc27c714-c711-4a26-808c-b5073c5186a7",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5086672",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5095093",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "b7d56fa5-000d-49fd-b2a8-2a734a27a70c",
+            "architecture": "arm64"
+        },
+        {
+            "version": "1507",
+            "update": "BASE",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5094127",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "BASE",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5093998",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5127653",
+            "architecture": "arm64"
+        },
+        {
+            "version": "1909",
+            "update": "BASE",
+            "architecture": "arm64"
+        },
+        {
+            "version": "21H1",
+            "update": "BASE",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-Insider",
+            "update": "5843705f-1c98-404a-a371-de61bb26c07e",
+            "architecture": "amd64"
+        },
+        {
+            "version": "21H2",
+            "update": "KB5136493",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5083806",
+            "architecture": "arm64"
+        },
+        {
+            "version": "11-23H2",
+            "update": "KB5134130",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-26H1",
+            "update": "KB5132059",
+            "architecture": "arm64"
+        },
+        {
+            "version": "1809",
+            "update": "KB5094123",
+            "architecture": "amd64"
+        },
+        {
+            "version": "11-24H2",
+            "update": "KB5121767",
+            "architecture": "amd64"
         },
         {
             "version": "11-24H2",
@@ -1621,14 +1611,24 @@
             "architecture": "arm64"
         },
         {
-            "version": "11-24H2",
-            "update": "KB5094126",
+            "version": "1607",
+            "update": "KB5078938",
+            "architecture": "amd64"
+        },
+        {
+            "version": "20H2",
+            "update": "BASE",
             "architecture": "arm64"
         },
         {
-            "version": "11-Insider",
-            "update": "89851b08-f15d-4997-bfc9-15f74b2d6dcc",
+            "version": "1607",
+            "update": "KB5134123",
             "architecture": "amd64"
+        },
+        {
+            "version": "11-26H2",
+            "update": "BASE",
+            "architecture": "arm64"
         }
     ],
     "binaries": {
